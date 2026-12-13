@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.keystore
+*.jks
+*.p12
+*.pem
+.env*

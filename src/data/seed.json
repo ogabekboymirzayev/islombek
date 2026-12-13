@@ -1,0 +1,1156 @@
+[
+  {
+    "id": "seed-andijon-1",
+    "districtId": "andijon",
+    "file": "andijon-1.jpg",
+    "title": "Devonaboy jome masjidi",
+    "cat": "Tarixiy",
+    "year": "2025",
+    "desc": "Andijon shahridagi Devonaboy jome masjidining old ko'rinishi.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Devonaboy_Jome_Mosque,_Andijan,_Uzbekistan.jpg"
+    }
+  },
+  {
+    "id": "seed-andijon-2",
+    "districtId": "andijon",
+    "file": "andijon-2.jpg",
+    "title": "Bobur bog'i darvozasi",
+    "cat": "Zamonaviy",
+    "year": "2019",
+    "desc": "Bog'ishamoldagi Bobur milliy bog'iga kirish qismi.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Arina Pan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%91%D0%BE%D0%B1%D1%83%D1%80%D0%B0_%D0%B2%D1%85%D0%BE%D0%B4.jpg"
+    }
+  },
+  {
+    "id": "seed-andijon-3",
+    "districtId": "andijon",
+    "file": "andijon-3.jpg",
+    "title": "Bobur bog'i xiyoboni",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "Bobur milliy bog'idagi xiyobon va zinapoya.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Arina Pan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%91%D0%BE%D0%B1%D1%83%D1%80%D0%B0,_%D0%91%D0%BE%D0%B3%D0%B8%D1%88%D0%B0%D0%BC%D0%BE%D0%BB.jpg"
+    }
+  },
+  {
+    "id": "seed-andijon-4",
+    "districtId": "andijon",
+    "file": "andijon-4.jpg",
+    "title": "Musiqali drama teatri",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Andijon viloyati musiqali drama teatri binosi.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Abdurahmon Egamberdiyev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_musiqali_drama_teatri.jpg"
+    }
+  },
+  {
+    "id": "seed-andijon-5",
+    "districtId": "andijon",
+    "file": "andijon-5.jpg",
+    "title": "Qoradaryo sohili",
+    "cat": "Tabiat",
+    "year": "2015",
+    "desc": "Andijon shahri yaqinidagi Qoradaryo manzarasi.",
+    "place": "Andijon shahri yaqini",
+    "credit": {
+      "author": "Carpodacus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karadarya_river.JPG"
+    }
+  },
+  {
+    "id": "seed-andijon-6",
+    "districtId": "andijon",
+    "file": "andijon-6.jpg",
+    "title": "Qoradaryo temir yo'l ko'prigi",
+    "cat": "Tarixiy",
+    "year": "2015",
+    "desc": "Qoradaryo ustidan o'tgan temir yo'l ko'prigi.",
+    "place": "Andijon shahri yaqini",
+    "credit": {
+      "author": "Carpodacus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Railway_bridge_across_Kara_Darya.JPG"
+    }
+  },
+  {
+    "id": "seed-andijon-7",
+    "districtId": "andijon",
+    "file": "andijon-7.jpg",
+    "title": "Katta Farg'ona kanali",
+    "cat": "Tabiat",
+    "year": "2015",
+    "desc": "Kanalning Andijon shahri yaqinidagi qismi.",
+    "place": "Andijon shahri yaqini",
+    "credit": {
+      "author": "Carpodacus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Fergana_Canal_near_Andijan.jpg"
+    }
+  },
+  {
+    "id": "seed-andijon-8",
+    "districtId": "andijon",
+    "file": "andijon-8.jpg",
+    "title": "Shahar markaziy maydoni",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Andijon shahrining markaziy ko'chalaridan biri.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Abdurahmon Egamberdiyev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_shahri.jpg"
+    }
+  },
+  {
+    "id": "seed-asaka-1",
+    "districtId": "asaka",
+    "file": "asaka-1.jpg",
+    "title": "Asakada quyosh botishi",
+    "cat": "Tabiat",
+    "year": "2022",
+    "desc": "Asaka tumanida kun botishi manzarasi.",
+    "credit": {
+      "author": "Sadoqat Xusanova",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Asaka_tumani_kun_botishi.jpg"
+    }
+  },
+  {
+    "id": "seed-asaka-2",
+    "districtId": "asaka",
+    "file": "asaka-2.jpg",
+    "title": "Jome majmuasi ayvoni",
+    "cat": "Tarixiy",
+    "year": "2023",
+    "desc": "Andijon Jome majmuasining yog'och ustunli ayvoni.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Finikchik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jome_masjid_majmuasi_2.jpg"
+    }
+  },
+  {
+    "id": "seed-asaka-3",
+    "districtId": "asaka",
+    "file": "asaka-3.jpg",
+    "title": "Jome majmuasi gumbazi",
+    "cat": "Tarixiy",
+    "year": "2023",
+    "desc": "Andijon Jome majmuasining koshinkor gumbazi.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Abdurahmon Egamberdiyev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jome_masjidi1.jpg"
+    }
+  },
+  {
+    "id": "seed-asaka-4",
+    "districtId": "asaka",
+    "file": "asaka-4.jpg",
+    "title": "Navoiy nomli istirohat bog'i",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Alisher Navoiy nomidagi madaniyat va istirohat bog'i.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Xasanboy off",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alisher_Navoiy_nomli_markaziy_madaniyat_va_istirohat_bog%CA%BBi_(Andijon_viloyati,_Andijon_shahri).jpg"
+    }
+  },
+  {
+    "id": "seed-asaka-5",
+    "districtId": "asaka",
+    "file": "asaka-5.jpg",
+    "title": "Eko-park xiyoboni",
+    "cat": "Zamonaviy",
+    "year": "2022",
+    "desc": "Andijondagi Eko-park xiyoboni.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Ella's page",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eco_Park_in_Andijan.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-1",
+    "districtId": "baliqchi",
+    "file": "baliqchi-1.jpg",
+    "title": "Uchbuloq ziyoratgohi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Baliqchi shaharchasi, “Ko'l” MFY, Uchbuloq ko'chasi.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Uchbuloq_ziyoratgohi.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-2",
+    "districtId": "baliqchi",
+    "file": "baliqchi-2.jpg",
+    "title": "Oxunbuva ziyoratgohi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "O'rtaqo'rg'on aholi punkti, Mashrab ko'chasi.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxunbuva_ziyoratgohi.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-3",
+    "districtId": "baliqchi",
+    "file": "baliqchi-3.jpg",
+    "title": "Qirg'izbobo ziyoratgohi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Olimbek aholi punkti, “Sahovat” MFY, Fidokor ko'chasi.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qirgizbuva_ziyoratgohi.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-4",
+    "districtId": "baliqchi",
+    "file": "baliqchi-4.jpg",
+    "title": "Tuzluq momo ziyoratgohi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Mirzaboshichek aholi punkti, “Sortepa” MFY.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tuzluq_momo_ziyoratgohi.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-5",
+    "districtId": "baliqchi",
+    "file": "baliqchi-5.jpg",
+    "title": "So'fi ota maqbarasi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Guliston aholi punkti, “Turkiston” MFY.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sofi_ota_maqbarasi.jpg"
+    }
+  },
+  {
+    "id": "seed-baliqchi-6",
+    "districtId": "baliqchi",
+    "file": "baliqchi-6.jpg",
+    "title": "So'fi ota masjidi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Guliston aholi punkti, “Turkiston” MFY.",
+    "credit": {
+      "author": "Umidjon Mamarasulov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sofi_ota_masjidi.jpg"
+    }
+  },
+  {
+    "id": "seed-boston-1",
+    "districtId": "boston",
+    "file": "boston-1.jpg",
+    "title": "Bo'ston dehqon bozori",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Bo'ston tumanidagi dehqon bozori darvozasi.",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bo%CA%BBston_tumani_dehqon_bozori.jpg"
+    }
+  },
+  {
+    "id": "seed-boston-2",
+    "districtId": "boston",
+    "file": "boston-2.jpg",
+    "title": "Bo'ston tumani belgisi",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Tumanga kirishdagi belgining tungi ko'rinishi.",
+    "credit": {
+      "author": "Xasanboy off",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bo%CA%BBston_tumani.jpg"
+    }
+  },
+  {
+    "id": "seed-boston-3",
+    "districtId": "boston",
+    "file": "boston-3.jpg",
+    "title": "Paxta dalasi",
+    "cat": "Tabiat",
+    "year": "2008",
+    "desc": "Farg'ona vodiysidagi paxta dalasi.",
+    "place": "Farg'ona viloyati",
+    "credit": {
+      "author": "→ «« Man77 »» [de]·[bar]",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cotton_field_ferghana.JPG"
+    }
+  },
+  {
+    "id": "seed-boston-4",
+    "districtId": "boston",
+    "file": "boston-4.jpg",
+    "title": "Farg'ona kanali bo'yi",
+    "cat": "Tabiat",
+    "year": "2022",
+    "desc": "Farg'ona kanali va qirg'oqdagi daraxtlar.",
+    "place": "Farg'ona vodiysi",
+    "credit": {
+      "author": "Komilov Fayzullo Yaminjon ogli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D1%80%D0%B3%D0%BE%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8.jpg"
+    }
+  },
+  {
+    "id": "seed-buloqboshi-1",
+    "districtId": "buloqboshi",
+    "file": "buloqboshi-1.jpg",
+    "title": "Lolaqizg'aldoq dalasi",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Bahorgi lolaqizg'aldoq dalasi.",
+    "place": "Andijon shahri yaqini",
+    "credit": {
+      "author": "Botirov1ch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lola_qizg%27aldoq.jpg"
+    }
+  },
+  {
+    "id": "seed-buloqboshi-2",
+    "districtId": "buloqboshi",
+    "file": "buloqboshi-2.jpg",
+    "title": "Adirdan ko'rinish",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Tepalikdan shahar va osmon manzarasi.",
+    "place": "Xonobod shahri",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xonobod_shahri_ko%CA%BBrinishi.jpg"
+    }
+  },
+  {
+    "id": "seed-buloqboshi-3",
+    "districtId": "buloqboshi",
+    "file": "buloqboshi-3.jpg",
+    "title": "Tomosha maydonchasi",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Tepalikdagi yog'och tomosha maydonchasi.",
+    "place": "Xonobod shahri",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xonobod_shahri_ko%CA%BBrinishi2.jpg"
+    }
+  },
+  {
+    "id": "seed-buloqboshi-4",
+    "districtId": "buloqboshi",
+    "file": "buloqboshi-4.jpg",
+    "title": "Choyxona hovlisi",
+    "cat": "Zamonaviy",
+    "year": "2019",
+    "desc": "Xonoboddagi choyxona hovlisi.",
+    "place": "Xonobod shahri",
+    "credit": {
+      "author": "Дилшодбек Аскаров",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tea_house_in_Khonobod,_Andijan.jpg"
+    }
+  },
+  {
+    "id": "seed-buloqboshi-5",
+    "districtId": "buloqboshi",
+    "file": "buloqboshi-5.jpg",
+    "title": "Vodiy panoramasi",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "“Xonobod” sanatoriysi hududidan panorama.",
+    "place": "Xonobod shahri",
+    "credit": {
+      "author": "Eastmantemp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Khonobod_uzbekistan_panoramic_view.jpg"
+    }
+  },
+  {
+    "id": "seed-izboskan-1",
+    "districtId": "izboskan",
+    "file": "izboskan-1.jpg",
+    "title": "Olma ko'chatzori",
+    "cat": "Tabiat",
+    "year": "2014",
+    "desc": "Izboskan tumanidagi olma ko'chatzorida bog'bonlar bilan suhbat.",
+    "credit": {
+      "author": "Shuhrataxmedov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Surveys_in_apple_nursery_(Andijan_province,_Izboskan_district).JPG"
+    }
+  },
+  {
+    "id": "seed-izboskan-2",
+    "districtId": "izboskan",
+    "file": "izboskan-2.jpg",
+    "title": "Ko'chat payvandlash",
+    "cat": "Tabiat",
+    "year": "2014",
+    "desc": "Mevali daraxt ko'chatini payvandlash jarayoni.",
+    "place": "Andijon viloyati",
+    "credit": {
+      "author": "Shuhrataxmedov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grafting_process_(Uzbekistan,_Andijan_province).JPG"
+    }
+  },
+  {
+    "id": "seed-izboskan-3",
+    "districtId": "izboskan",
+    "file": "izboskan-3.jpg",
+    "title": "Kanal bo'yida oqshom",
+    "cat": "Tabiat",
+    "year": "2020",
+    "desc": "Katta Farg'ona kanalining oqshomgi manzarasi.",
+    "place": "Katta Farg'ona kanali",
+    "credit": {
+      "author": "Aqsaqal-from-Andijan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:02_%D0%92%D0%B5%D1%87%D0%B5%D1%80_%D0%BD%D0%B0_%D0%91%D0%A4%D0%9A.jpg"
+    }
+  },
+  {
+    "id": "seed-izboskan-4",
+    "districtId": "izboskan",
+    "file": "izboskan-4.jpg",
+    "title": "Bog'dagi gulzor",
+    "cat": "Tabiat",
+    "year": "2024",
+    "desc": "Bobur milliy bog'idagi bahorgi gulzor.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Arina Pan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%91%D0%BE%D0%B1%D1%83%D1%80%D0%B0,_%D0%91%D0%BE%D0%B3%D0%B8%D1%88%D0%B0%D0%BC%D0%BE%D0%BB_3.jpg"
+    }
+  },
+  {
+    "id": "seed-jalaquduq-1",
+    "districtId": "jalaquduq",
+    "file": "jalaquduq-1.jpg",
+    "title": "Jalaquduq tumani belgisi",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Tumanga kirishdagi yodgorlik belgisi.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalaquduq_District.jpg"
+    }
+  },
+  {
+    "id": "seed-jalaquduq-2",
+    "districtId": "jalaquduq",
+    "file": "jalaquduq-2.jpg",
+    "title": "Jalaquduq markazi",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Tuman markazidagi bino va maydon.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalaquduq56.jpg"
+    }
+  },
+  {
+    "id": "seed-jalaquduq-3",
+    "districtId": "jalaquduq",
+    "file": "jalaquduq-3.jpg",
+    "title": "Yo'l bo'yidagi gulzor",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Jalaquduqdagi ko'kalamzor hudud.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalaquduq24.jpg"
+    }
+  },
+  {
+    "id": "seed-jalaquduq-4",
+    "districtId": "jalaquduq",
+    "file": "jalaquduq-4.jpg",
+    "title": "Markaziy xiyobon",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Jalaquduq tumanidagi xiyobon.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalaquduq_District05.jpg"
+    }
+  },
+  {
+    "id": "seed-jalaquduq-5",
+    "districtId": "jalaquduq",
+    "file": "jalaquduq-5.jpg",
+    "title": "Ko'p qavatli uylar",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Jalaquduq tumanidagi yangi turar joylar.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalaquduq_District14.jpg"
+    }
+  },
+  {
+    "id": "seed-marhamat-1",
+    "districtId": "marhamat",
+    "file": "marhamat-1.jpg",
+    "title": "Marhamatga kirish belgisi",
+    "cat": "Zamonaviy",
+    "year": "2025",
+    "desc": "Marhamat tumanining kirish qismi.",
+    "credit": {
+      "author": "Komilkhuja",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Marhamat_tumanining_kirish_qismi.jpg"
+    }
+  },
+  {
+    "id": "seed-marhamat-2",
+    "districtId": "marhamat",
+    "file": "marhamat-2.jpg",
+    "title": "Shahar stelasi",
+    "cat": "Zamonaviy",
+    "year": "2014",
+    "desc": "Marhamat shahriga kirishdagi stela.",
+    "credit": {
+      "author": "thvanx",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%BD%D0%B0%D0%BA_%D0%BF%D1%80%D0%B8_%D0%B2%D1%8A%D0%B5%D0%B7%D0%B4%D0%B5_%D0%B2_%D0%9C%D0%B0%D1%80%D1%85%D0%B0%D0%BC%D0%B0%D1%82.jpg"
+    }
+  },
+  {
+    "id": "seed-marhamat-3",
+    "districtId": "marhamat",
+    "file": "marhamat-3.jpg",
+    "title": "Marhamat dalalari",
+    "cat": "Tabiat",
+    "year": "2021",
+    "desc": "Dalalar orasidagi terakli yo'l.",
+    "credit": {
+      "author": "Ella's page",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marhamat_District_in_Andijan_region.jpg"
+    }
+  },
+  {
+    "id": "seed-marhamat-4",
+    "districtId": "marhamat",
+    "file": "marhamat-4.jpg",
+    "title": "Tuman ko'chasi",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "Marhamat tumanidagi ko'cha ko'rinishi.",
+    "credit": {
+      "author": "Sadoqat Xusanova",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_viloyati_Marhamat_tumani.jpg"
+    }
+  },
+  {
+    "id": "seed-marhamat-5",
+    "districtId": "marhamat",
+    "file": "marhamat-5.jpg",
+    "title": "Tank yodgorligi",
+    "cat": "Tarixiy",
+    "year": "2014",
+    "desc": "Marhamat shahridagi tank yodgorligi.",
+    "credit": {
+      "author": "thvanx",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%BD%D0%BA_%D0%B2_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B5_%D0%9C%D0%B0%D1%80%D1%85%D0%B0%D0%BC%D0%B0%D1%82.jpg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-1",
+    "districtId": "oltinkol",
+    "file": "oltinkol-1.jpg",
+    "title": "Oltinko'l temir yo'l stansiyasi",
+    "cat": "Tarixiy",
+    "year": "",
+    "desc": "Oltinko'l stansiyasi binosi.",
+    "credit": {
+      "author": "ojkumena",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%90%D0%BB%D1%82%D1%8B%D0%BD%D0%BA%D1%83%D0%BB%D1%8C_5537243.jpeg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-2",
+    "districtId": "oltinkol",
+    "file": "oltinkol-2.jpg",
+    "title": "Qayirma suv minorasi",
+    "cat": "Tarixiy",
+    "year": "2022",
+    "desc": "“Qayirma” MFY hududidagi suv minorasi.",
+    "credit": {
+      "author": "Jasurbek Yoshlari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oltinko%27l_tuman_Qayirma_MFY_Suv_minorasi.jpg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-3",
+    "districtId": "oltinkol",
+    "file": "oltinkol-3.jpg",
+    "title": "Uzunko'cha",
+    "cat": "Tabiat",
+    "year": "2022",
+    "desc": "“Uzunko'cha” MFYdagi uzun ko'chalardan biri.",
+    "credit": {
+      "author": "G'aniev Abbosbek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oltinko%27l_tumani_Uzunko%27cha_MFY_da_joylashgan_Uzunko%27chalardan_biri.jpg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-4",
+    "districtId": "oltinkol",
+    "file": "oltinkol-4.jpg",
+    "title": "2-maktab",
+    "cat": "Zamonaviy",
+    "year": "2022",
+    "desc": "Oltinko'l tumanidagi 2-maktab hovlisi.",
+    "credit": {
+      "author": "Qobulov Humoyunjon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oltinko%27l_tuman_2-maktab.jpg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-5",
+    "districtId": "oltinkol",
+    "file": "oltinkol-5.jpg",
+    "title": "37-maktab",
+    "cat": "Zamonaviy",
+    "year": "2022",
+    "desc": "Oltinko'l tumanidagi 37-umumta'lim maktabi.",
+    "credit": {
+      "author": "Ziyodulla Abdullayev Yoshlari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oltinko%27l_tuman_XTBga_qarashli_37-maktab.jpg"
+    }
+  },
+  {
+    "id": "seed-oltinkol-6",
+    "districtId": "oltinkol",
+    "file": "oltinkol-6.jpg",
+    "title": "51-maktab",
+    "cat": "Zamonaviy",
+    "year": "2022",
+    "desc": "Oltinko'l tumanidagi 51-maktab binosi.",
+    "credit": {
+      "author": "Asilbek Xoliqov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oltinko%27l_tuman_51-maktab.jpg"
+    }
+  },
+  {
+    "id": "seed-paxtaobod-1",
+    "districtId": "paxtaobod",
+    "file": "paxtaobod-1.jpg",
+    "title": "Bobur muzeyi gumbazi",
+    "cat": "Tarixiy",
+    "year": "2024",
+    "desc": "Bobur milliy bog'i majmuasidagi bino.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Arina Pan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%91%D0%BE%D0%B1%D1%83%D1%80%D0%B0,_%D0%91%D0%BE%D0%B3%D0%B8%D1%88%D0%B0%D0%BC%D0%BE%D0%BB_4.jpg"
+    }
+  },
+  {
+    "id": "seed-paxtaobod-2",
+    "districtId": "paxtaobod",
+    "file": "paxtaobod-2.jpg",
+    "title": "Charxpalak",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Bobur bog'idagi charxpalak va shahar manzarasi.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Finikchik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bog%CA%BBishamoldagi_charxfalak.jpg"
+    }
+  },
+  {
+    "id": "seed-paxtaobod-3",
+    "districtId": "paxtaobod",
+    "file": "paxtaobod-3.jpg",
+    "title": "Osma yo'l",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Bog'ishamoldagi osma yo'l.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Finikchik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bog%CA%BBishamol_osma_yo%CA%BBl.jpg"
+    }
+  },
+  {
+    "id": "seed-paxtaobod-4",
+    "districtId": "paxtaobod",
+    "file": "paxtaobod-4.jpg",
+    "title": "Bog'ishamol tepaligi",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Bog'ishamol tepaligidagi shiypon.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Finikchik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bog%CA%BBishamol_manzarasi.jpg"
+    }
+  },
+  {
+    "id": "seed-paxtaobod-5",
+    "districtId": "paxtaobod",
+    "file": "paxtaobod-5.jpg",
+    "title": "Tepalikdan manzara",
+    "cat": "Tabiat",
+    "year": "2019",
+    "desc": "Bog'ishamoldan shahar tomonga ko'rinish.",
+    "place": "Andijon shahri",
+    "credit": {
+      "author": "Arina Pan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%91%D0%BE%D0%B1%D1%83%D1%80%D0%B0,_%D0%B2%D0%B8%D0%B4_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+    }
+  },
+  {
+    "id": "seed-qorgontepa-1",
+    "districtId": "qorgontepa",
+    "file": "qorgontepa-1.jpg",
+    "title": "Ma'murobod",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Qo'rg'ontepa tumanidagi Ma'murobod hududi.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Ma%27murobod_(Qo%CA%BBrg%CA%BBontepa_tumani).jpg"
+    }
+  },
+  {
+    "id": "seed-qorgontepa-2",
+    "districtId": "qorgontepa",
+    "file": "qorgontepa-2.jpg",
+    "title": "Qo'rg'ontepa ko'chasi",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Qo'rg'ontepadagi markaziy ko'cha.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Qo%CA%BBrg%CA%BBontepa_0.jpg"
+    }
+  },
+  {
+    "id": "seed-qorgontepa-3",
+    "districtId": "qorgontepa",
+    "file": "qorgontepa-3.jpg",
+    "title": "Bo'rilik yo'li",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Bo'rilik qishlog'i yonidagi yo'l.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bo%CA%BBrilik.jpg"
+    }
+  },
+  {
+    "id": "seed-qorgontepa-4",
+    "districtId": "qorgontepa",
+    "file": "qorgontepa-4.jpg",
+    "title": "Tuman binosi",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Qo'rg'ontepa tumanidagi yangi bino.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Qo%CA%BBrg%CA%BBontepa_tumani_30.jpg"
+    }
+  },
+  {
+    "id": "seed-qorgontepa-5",
+    "districtId": "qorgontepa",
+    "file": "qorgontepa-5.jpg",
+    "title": "Ma'murobod yo'li",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Ma'murobod yaqinidagi yo'l.",
+    "credit": {
+      "author": "Mirzoulugʻbek",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Ma%27murobod_(Qo%CA%BBrg%CA%BBontepa_tumani)_19.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-1",
+    "districtId": "shahrixon",
+    "file": "shahrixon-1.jpg",
+    "title": "Hunarmandlar markazi",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "Shahrixondagi hunarmandlik markazi hovlisi.",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunarmandlik_markazi_(Shaxrihon).jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-2",
+    "districtId": "shahrixon",
+    "file": "shahrixon-2.jpg",
+    "title": "Hunarmandlar darvozasi",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "Hunarmandlik markazining koshinkor darvozasi.",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunarmandlik_markazi_(Shaxrihon)2.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-3",
+    "districtId": "shahrixon",
+    "file": "shahrixon-3.jpg",
+    "title": "Shahrixon dehqon bozori",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Shahrixon shahridagi dehqon bozori.",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shaxrihon_dehqon_bozori.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-4",
+    "districtId": "shahrixon",
+    "file": "shahrixon-4.jpg",
+    "title": "Ponsod jome masjidi",
+    "cat": "Tarixiy",
+    "year": "2023",
+    "desc": "Ponsod jome masjidi va minorasi.",
+    "credit": {
+      "author": "Xasanboy off",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shahrixon_tuman_Ponsod_jome_masjidi.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-5",
+    "districtId": "shahrixon",
+    "file": "shahrixon-5.jpg",
+    "title": "Namozgoh jome masjidi",
+    "cat": "Tarixiy",
+    "year": "2023",
+    "desc": "Namozgoh jome masjidi gumbazining tungi ko'rinishi.",
+    "credit": {
+      "author": "Xasanboy off",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_viloyati_Shahrixon_tumani_Namozgoh_jome_masjidi.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-6",
+    "districtId": "shahrixon",
+    "file": "shahrixon-6.jpg",
+    "title": "Shahrixonsoy",
+    "cat": "Tabiat",
+    "year": "2024",
+    "desc": "Shahrixonsoy suvi va qirg'oqdagi daraxtlar.",
+    "credit": {
+      "author": "Umarxon III",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakhrikhansay_water_channel.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-7",
+    "districtId": "shahrixon",
+    "file": "shahrixon-7.jpg",
+    "title": "Xotira maydoni",
+    "cat": "Tarixiy",
+    "year": "2023",
+    "desc": "Shahrixon tumanidagi Xotira maydoni.",
+    "credit": {
+      "author": "Xasanboy off",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_viloyati_Shahrixon_tumani_Xotira_maydoni.jpg"
+    }
+  },
+  {
+    "id": "seed-shahrixon-8",
+    "districtId": "shahrixon",
+    "file": "shahrixon-8.jpg",
+    "title": "Tuman hokimligi",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "Shahrixon tumani hokimligi binosi.",
+    "credit": {
+      "author": "Anjaniy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Shahrixon_tumani_hokimligi_0.jpg"
+    }
+  },
+  {
+    "id": "seed-ulugnor-1",
+    "districtId": "ulugnor",
+    "file": "ulugnor-1.jpg",
+    "title": "G'alaba qishlog'i osmondan",
+    "cat": "Tabiat",
+    "year": "2016",
+    "desc": "Ulug'nor tumanidagi G'alaba qishlog'ining samolyotdan olingan surati.",
+    "credit": {
+      "author": "A.Savin",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "source": "https://commons.wikimedia.org/wiki/File:Ulugnor_District_Galaba_aerial_photo_03-2016.jpg"
+    }
+  },
+  {
+    "id": "seed-ulugnor-2",
+    "districtId": "ulugnor",
+    "file": "ulugnor-2.jpg",
+    "title": "Oxunboboyev kanali",
+    "cat": "Tabiat",
+    "year": "",
+    "desc": "Oxunboboyev nomidagi kanal.",
+    "place": "Farg'ona vodiysi",
+    "credit": {
+      "author": "Carpodacus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Canal_named_after_Akhunbabaev.jpg"
+    }
+  },
+  {
+    "id": "seed-ulugnor-3",
+    "districtId": "ulugnor",
+    "file": "ulugnor-3.jpg",
+    "title": "Katta kanal sohili",
+    "cat": "Tabiat",
+    "year": "2015",
+    "desc": "Katta Farg'ona kanalining Qoradaryo qismi.",
+    "place": "Andijon shahri yaqini",
+    "credit": {
+      "author": "Carpodacus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Fergana_Canal.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-1",
+    "districtId": "xojaobod",
+    "file": "xojaobod-1.jpg",
+    "title": "Imom ota tog'lari",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Imom ota tog'larining bahorgi manzarasi.",
+    "credit": {
+      "author": "Abdurahmon Egamberdiyev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Andijon_Imom_ota_tog%27lari.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-2",
+    "districtId": "xojaobod",
+    "file": "xojaobod-2.jpg",
+    "title": "Manak shaharchasi",
+    "cat": "Zamonaviy",
+    "year": "2025",
+    "desc": "Manak shaharchasi ko'chasi, 2025-yil noyabr.",
+    "credit": {
+      "author": "Abdulloh u",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manak_rasmi.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-3",
+    "districtId": "xojaobod",
+    "file": "xojaobod-3.jpg",
+    "title": "Dilkushod qishlog'i",
+    "cat": "Zamonaviy",
+    "year": "2023",
+    "desc": "Dilkushod qishlog'iga burilish belgisi.",
+    "credit": {
+      "author": "Umarxon III",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dilkushod.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-4",
+    "districtId": "xojaobod",
+    "file": "xojaobod-4.jpg",
+    "title": "Sho'r mahalla",
+    "cat": "Zamonaviy",
+    "year": "2024",
+    "desc": "“Qorabuloq” MFYga qarashli Tarannum (Sho'r) mahallasi.",
+    "credit": {
+      "author": "Salohiddinium",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Shor_mahhalasi.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-5",
+    "districtId": "xojaobod",
+    "file": "xojaobod-5.jpg",
+    "title": "Gagarin qishlog'i yo'li",
+    "cat": "Tabiat",
+    "year": "2023",
+    "desc": "Gagarin qishlog'i chekkasidagi yo'l.",
+    "credit": {
+      "author": "Mirzoulug'bek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gagarin,_Xo%CA%BBjaobod_District.jpg"
+    }
+  },
+  {
+    "id": "seed-xojaobod-6",
+    "districtId": "xojaobod",
+    "file": "xojaobod-6.jpg",
+    "title": "Chilustun etagi",
+    "cat": "Tabiat",
+    "year": "2025",
+    "desc": "Manak atrofidagi dala, uzoqda Chilustun tog'lari.",
+    "credit": {
+      "author": "Abdulloh u",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manak_ekologiyasi_2.jpg"
+    }
+  }
+]
