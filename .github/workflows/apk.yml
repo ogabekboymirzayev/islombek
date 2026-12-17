@@ -2,7 +2,7 @@ name: APK
 
 on:
   push:
-    branches: [main]
+    branches: [main, google-play-aab]
   workflow_dispatch:
 
 permissions:
@@ -37,8 +37,10 @@ jobs:
           if [ -n "$KEYSTORE_BASE64" ]; then
             export ANDROID_KEYSTORE_PATH="$RUNNER_TEMP/release.p12"
             echo "$KEYSTORE_BASE64" | base64 -d > "$ANDROID_KEYSTORE_PATH"
-            ./gradlew assembleRelease
+            ./gradlew assembleRelease bundleRelease
             cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/apk/andijon-atlasi.apk"
+            # Google Play uchun AAB (xuddi shu kalit bilan imzolangan)
+            cp app/build/outputs/bundle/release/app-release.aab "$RUNNER_TEMP/apk/andijon-atlasi.aab"
           else
             echo "::warning::Imzo kaliti yo'q, sinov APK yig'ildi"
             ./gradlew assembleDebug
@@ -47,4 +49,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: andijon-atlasi
-          path: ${{ runner.temp }}/apk/*.apk
+          path: |
+            ${{ runner.temp }}/apk/*.apk
+            ${{ runner.temp }}/apk/*.aab
